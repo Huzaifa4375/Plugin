@@ -1,0 +1,14 @@
+name: AIPlayer
+version: 4.0.0-foundation
+main: com.aiplayer.v4.AIPlayerPlugin
+api-version: '26.4.1'
+author: AIPlayer
+description: Citizens-free villager NPC kingdom foundation.
+commands:
+  aiplayer:
+    description: Manage AIPlayer foundation NPCs.
+    usage: /aiplayer <create|status|remove>
+    permission: aiplayer.admin
+permissions:
+  aiplayer.admin:
+    default: op
